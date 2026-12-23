@@ -31,5 +31,4 @@ int main(){
     number = phone[name];       //find number
     cout<<"Number: "<<number<<endl;
     return 0;
-
 }

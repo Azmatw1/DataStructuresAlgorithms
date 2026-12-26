@@ -1,4 +1,7 @@
 #include<iostream>
+#include<cstring>
+#include<cstddef>
+#include<windows.h>
 using namespace std;
 
 struct node{
@@ -59,6 +62,7 @@ void printList(node * head){
 void deleteListRec( node*&head){
     if(head==nullptr) return;   //base case
     deleteListRec(head->next);
+    SecureZeroMemory(head,sizeof(head) );
     delete head;
     cout<<head<<" ";
     head = nullptr;     //specific declaration!
